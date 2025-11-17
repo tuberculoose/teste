@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albert Einstein: O Gênio da Física Moderna</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f0f0f0, #d3d3d3);
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        header p {
+            font-size: 1.3em;
+            margin-top: 10px;
+            font-weight: 300;
+        }
+        nav {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 15px 0;
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+            backdrop-filter: blur(10px);
+        }
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: 500;
+            transition: all 0.3s;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        nav a:hover {
+            background-color: #2c3e50;
+            color: white;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+        .section {
+            margin-bottom: 50px;
+        }
+        .section h2 {
+            color: #2c3e50;
+            border-bottom: 3px solid #e74c3c;
+            padding-bottom: 15px;
+            font-size: 2em;
+            text-align: center;
+        }
+        .section p {
+            margin: 20px 0;
+            text-align: justify;
+            font-size: 1.1em;
+        }
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+        .timeline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin: 30px 0;
+        }
+        .timeline-item {
+            background: linear-gradient(135deg, #ecf0f1, #bdc3c7);
+            padding: 20px;
+            margin: 10px;
+            border-radius: 15px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+        .timeline-item:hover {
+            transform: translateY(-5px);
+        }
+        .timeline-item h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        .facts-list {
+            list-style: none;
+            padding: 0;
+        }
+        .facts-list li {
+            background-color: rgba(255, 255, 255, 0.8);
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+        footer p {
+            margin: 0;
+            font-size: 1.1em;
+        }
+        @media (max-width: 768px) {
+            .timeline {
+                flex-direction: column;
+                align-items: center;
+            }
+            .timeline-item {
+                width: 90%;
+            }
+            header h1 {
+                font-size: 2.2em;
+            }
+            nav a {
+                margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Albert Einstein: O Gênio da Física Moderna</h1>
+        <p>Explore a vida, as descobertas revolucionárias e o legado de um dos maiores cientistas da história.</p>
+    </header>
+
+    <nav>
+        <a href="#introducao">Introdução</a>
+        <a href="#biografia">Biografia</a>
+        <a href="#descobertas">Descobertas</a>
+        <a href="#legado">Legado</a>
+        <a href="#conclusao">Conclusão</a>
+    </nav>
+
+    <div class="container">
+        <section id="introducao" class="section">
+            <h2>Introdução a Albert Einstein</h2>
+            <p>Albert Einstein (1879-1955) foi um físico teórico alemão, naturalizado suíço e americano, considerado um dos maiores gênios da ciência moderna. Sua contribuição mais famosa é a Teoria da Relatividade, que revolucionou nossa compreensão do espaço, tempo e energia. Ele recebeu o Prêmio Nobel de Física em 1921 pelo efeito fotoelétrico, e sua equação E=mc² simboliza a equivalência entre massa e energia. Einstein não apenas transformou a física, mas também influenciou a filosofia, a cultura e até a política global.</p>
+            <div class="image-container">
+                <img src="https://via.placeholder.com/800x400?text=Albert+Einstein" alt="Retrato de Albert Einstein">
+            </div>
+        </section>
+
+        <section id="biografia" class="section">
+            <h2>Biografia</h2>
+            <p>Nascido em Ulm, Alemanha, em 14 de março de 1879, Einstein mostrou interesse precoce pela ciência. Aos 16 anos, renunciou à cidadania alemã e estudou na Suíça, onde se formou em física. Trabalhou no Escritório de Patentes em Berna, onde desenvolveu suas ideias revolucionárias. Em 1914, mudou-se para Berlim, mas fugiu do nazismo em 1933, estabelecendo-se nos EUA. Casou-se duas vezes e teve filhos. Faleceu em Princeton, Nova Jersey, em 18 de abril de 1955.</p>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>1879: Nascimento</h3>
+                    <p>Nasce em Ulm, Alemanha. Família judaica, pai engenheiro.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>1905: Ano Milagroso</h3>
+                    <p>Publica quatro artigos revolucionários, incluindo a Relatividade Especial.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>1915: Relatividade Geral</h3>
+                    <p>Completa a teoria, prevendo curvatura do espaço-tempo pela gravidade.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>1921: Prêmio Nobel</h3>
+                    <p>Recebe o Nobel pelo efeito fotoelétrico, não pela relatividade.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>1933: Exílio</h3>
+                    <p>Foge da Alemanha nazista para os EUA, trabalha no Instituto de Estudos Avançados.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>1955: Morte</h3>
+                    <p>Falece aos 76 anos, deixando um legado científico imortal.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="descobertas" class="section">
+            <h2>Principais Descobertas</h2>
+            <p>Einstein desafiou as leis de Newton com suas teorias. A Relatividade Especial (1905) mostrou que espaço e tempo são relativos à velocidade. A Relatividade Geral (1915) descreveu a gravidade como curvatura do espaço-tempo. Ele também contribuiu para a mecânica quântica e a teoria do campo unificado. Sua equação E=mc² explica a energia nuclear.</p>
+            <ul class="facts-list">
+                <li><strong>Efeito Fotoelétrico:</strong> Demonstrou que luz comporta-se como partículas (fótons), explicando a emissão de elétrons.</li>
+                <li><strong>Movimento Browniano:</strong> Explicou o movimento aleatório de partículas em fluidos, confirmando a teoria atômica.</li>
+                <li><strong>Equivalência Massa-Energia:</strong> E=mc², base para energia nuclear e bombas atômicas.</li>
+                <li><strong>Relatividade:</strong> Mudou conceitos de simultaneidade e predisse dilatação do tempo e contração do comprimento.</li>
+            </ul>
+            <div class="image-container">
+                <img src="https://via.placeholder.com/800x400?text=Equação+E=mc²" alt="Equação E=mc² de Einstein">
+            </div>
+        </section>
+
+        <section id="legado" class="section">
+            <h2>Legado e Influência</h2>
+            <p>Einstein influenciou tecnologias modernas, como GPS e lasers. Seu pacifismo e ativismo contra o nazismo o tornaram ícone cultural. Recebeu honras mundiais, e sua imagem com cabelos despenteados é icônica. Hoje, suas ideias continuam inspirando pesquisas em física teórica, cosmologia e até inteligência artificial.</p>
+        </section>
+
+        <section id="conclusao" class="section">
+            <h2>Conclusão</h2>
+            <p>Albert Einstein não apenas expandiu os limites da ciência, mas também nos lembrou da curiosidade e imaginação. Seu trabalho mostra como uma mente questionadora pode mudar o mundo. Estude suas obras para apreciar a beleza da física.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Educação Científica. Todos os direitos reservados. Fontes: Biografias históricas e Institutos de Física.</p>
+    </footer>
+</body>
+</html>
